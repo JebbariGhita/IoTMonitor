@@ -1,0 +1,89 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="24dp">
+
+    <TextView
+        android:id="@+id/tvTitle"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="IoT Monitor"
+        android:textSize="26sp"
+        android:textStyle="bold"
+        android:gravity="center" />
+
+    <TextView
+        android:id="@+id/tvStatus"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="État : non connecté"
+        android:textSize="16sp"
+        android:layout_marginTop="16dp" />
+    <TextView
+        android:id="@+id/tvTemperature"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Température : -- °C"
+        android:textSize="20sp"
+        android:layout_marginTop="16dp" />
+
+    <TextView
+        android:id="@+id/tvHumidity"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Humidité : -- %"
+        android:textSize="20sp"
+        android:layout_marginTop="8dp" />
+    <TextView
+        android:id="@+id/tvLastMeasurement"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Dernière mesure : --:--:--"
+        android:textSize="14sp"
+        android:layout_marginTop="8dp" />
+    <EditText
+        android:id="@+id/etThreshold"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Seuil d’alerte"
+        android:inputType="numberDecimal"
+        android:layout_marginTop="16dp" />
+    <TextView
+        android:id="@+id/tvLedStatus"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="LED : OFF"
+        android:textSize="18sp"
+        android:layout_marginTop="16dp" />
+
+    <Switch
+        android:id="@+id/switchLed"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="LED laboratoire"
+        android:layout_marginTop="8dp" />
+    <Button
+        android:id="@+id/btnSimulate"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Générer une mesure"
+        android:layout_marginTop="24dp" />
+
+    <Button
+        android:id="@+id/btnReset"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Réinitialiser"
+        android:layout_marginTop="8dp" />
+    <TextView
+        android:id="@+id/tvAlert"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Alerte : aucune"
+        android:textSize="18sp"
+        android:layout_marginTop="16dp" />
+</LinearLayout>
